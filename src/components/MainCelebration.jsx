@@ -328,7 +328,7 @@ export default function MainCelebration() {
 
         {/* Footer */}
         <div style={{ textAlign:"center", marginTop:60, color:"rgba(255,255,255,0.2)", fontSize:14, fontFamily:"sans-serif" }}>
-          Made with love, from your friend 💜
+          Made with love, by mehbuba 💜
         </div>
       </div>
     </div>
